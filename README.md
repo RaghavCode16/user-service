@@ -18,6 +18,7 @@ A production-style backend service for user management with authentication, auth
 ## 📐 System Design
 
 flowchart LR
+
     Client["Client (Browser / Curl)"]
     
     Client -->|HTTP Request| API["FastAPI App (Docker)"]
